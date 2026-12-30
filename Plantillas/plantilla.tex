@@ -1,4 +1,4 @@
-\documentclass[11pt]{}  % book, article, report
+\documentclass[11pt]{}  % [oneside] book, article, report
 %Idioma y tipografía
 \usepackage[T1]{fontenc}
 \usepackage[spanish, mexico, es-noshorthands]{babel}
@@ -14,6 +14,7 @@
 \usepackage{booktabs}
 \usepackage{multicol}
 \usepackage{enumitem}
+\usepackage{titlesec}
 %Color, dibujos
 \usepackage{xcolor}
 \usepackage{tikz}
@@ -22,26 +23,28 @@
 %Ejemplo y ejercicios
 \theoremstyle{definition}
 \newtheorem{ejemplo}{Ejemplo}[section]
-
 \makeatletter
 \renewcommand{\maketitle}{
     \begin{titlepage}
         \centering
         \vspace*{10cm}
-        {\LARGE\textbf{\@title}}\par
+        {\LARGE\bfseries\@title}\par
         \vspace{10cm}
-        {\large\textbf{\@author}}\par
+        {\large\bfseries\@author}\par
         {\large\@date}
     \end{titlepage}
     \thispagestyle{empty}
 }
 \makeatother
-\title{}
+\title{FÍSICA}
 \author{Juan Cruz Osorio}
 \date{\today}
-
+\titleformat{\chapter}{\normalfont\Huge\bfseries}{\thechapter.}{0.5em}{}
 \begin{document}
 \maketitle
 \tableofcontents
 \thispagestyle{empty}
+\chapter{Mecánica}
+
 \end{document}
+
