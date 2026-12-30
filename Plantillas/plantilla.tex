@@ -1,13 +1,47 @@
-\documentclass{article}
-\usepackage[utf8]{inputenc}
-\usepackage[margin = 2.5cm]{geometry}
-\setlength{\parskip}{1em}
-\setlength{\parindent}{0pt}
-\usepackage{amsmath, amssymb}
+\documentclass[11pt]{}  % book, article, report
+%Idioma y tipografía
+\usepackage[T1]{fontenc}
+\usepackage[spanish, mexico, es-noshorthands]{babel}
+\usepackage{lmodern}
+%Página y párrafos
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{parskip}
+%Matemáticas
+\usepackage{amsmath, amssymb, amsthm}
+%Figuras, tablas y listas
 \usepackage{graphicx}
-\usepackage{hyperref}
+\usepackage{caption}
+\usepackage{booktabs}
 \usepackage{multicol}
+\usepackage{enumitem}
+%Color, dibujos
+\usepackage{xcolor}
+\usepackage{tikz}
+%Enlaces
+\usepackage[hidelinks]{hyperref}
+%Ejemplo y ejercicios
+\theoremstyle{definition}
+\newtheorem{ejemplo}{Ejemplo}[section]
+
+\makeatletter
+\renewcommand{\maketitle}{
+    \begin{titlepage}
+        \centering
+        \vspace*{10cm}
+        {\LARGE\textbf{\@title}}\par
+        \vspace{10cm}
+        {\large\textbf{\@author}}\par
+        {\large\@date}
+    \end{titlepage}
+    \thispagestyle{empty}
+}
+\makeatother
+\title{}
+\author{Juan Cruz Osorio}
+\date{\today}
 
 \begin{document}
-
+\maketitle
+\tableofcontents
+\thispagestyle{empty}
 \end{document}

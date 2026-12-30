@@ -37,7 +37,7 @@ def plantillas(vimrc, ruta):
                     a.write(comando)
 
 def comandos(vimrc):
-    c_latex = f"autocmd BufNewFile,BufRead *.tex nnoremap <C-b> :w<CR> :silent !pdflatex % && rm -f %:r.log %:r.aux %:r.toc %:r.out<CR> :redraw!<CR>\n"
+    c_latex = f"autocmd BufNewFile,BufRead *.tex nnoremap <C-b> :w<CR> :silent !pdflatex % && rm -f %:r.log %:r.aux %:r.out<CR> :redraw!<CR>\n"
     c_c = f"autocmd BufNewFile,BufRead *.c nnoremap <C-b> :w<CR> :silent !gcc %<CR> :redraw!<CR>\n"
     c_cpp = f"autocmd BufNewFile,BufRead *.cpp nnoremap <C-b> :w<CR> :silent !g++ %<CR> :redraw!<CR>\n"
 
