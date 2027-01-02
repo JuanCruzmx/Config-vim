@@ -6,6 +6,12 @@
 %Página y párrafos
 \usepackage[margin=2.5cm]{geometry}
 \usepackage{parskip}
+\usepackage{scrlayer-scrpage}
+    \clearpairofpagestyles
+    \ohead*{\pagemark}
+    \ihead{\leftmark}
+    \automark{chapter}
+    \setlength{\headheight}{15pt}
 %Matemáticas
 \usepackage{amsmath, amssymb, amsthm}
 %Figuras, tablas y listas
@@ -36,16 +42,14 @@
     \thispagestyle{empty}
 }
 \makeatother
-\title{}
+\title{FÍSICA}
 \author{Juan Cruz Osorio}
 \date{\today}
 \titleformat{\chapter}{\normalfont\Huge\bfseries}{\thechapter.}{0.5em}{}
 \begin{document}
     \maketitle
+    \frontmatter
     \tableofcontents
-    \thispagestyle{empty}
-    \clearpage
-    \setcounter{page}{1}
+    \mainmatter
 
 \end{document}
-
